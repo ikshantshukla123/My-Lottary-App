@@ -1,0 +1,35 @@
+{
+  "lib/chainlink-brownie-contracts": {
+    "tag": {
+      "name": "1.1.1",
+      "rev": "12393bd475bd60c222ff12e75c0f68effe1bbaaf"
+    }
+  },
+  "../../Block/Funde_me/lib/chainlink": {
+    "rev": "c40125c060c7d6a8456fbf7dda7fb2685ba615dd"
+  },
+  "lib/solmate": {
+    "tag": {
+      "name": "v6",
+      "rev": "a9e3ea26a2dc73bfa87f0cb189687d029028e0c5"
+    }
+  },
+  "../../Block/Funde_me/lib/chainlink-brownie-contracts": {
+    "rev": "6e324d8ad9fbb5519186ad9f1eaf99704de4c915"
+  },
+  "../../Block/Funde_me/lib/forge-std": {
+    "rev": "a3dca253700f19f15b1837c57c67b9388f5cc3fb"
+  },
+  "lib/foundry-devops": {
+    "tag": {
+      "name": "0.4.0",
+      "rev": "efff097a87e70c3d15661c9f2a2daeae0b33d5d5"
+    }
+  },
+  "lib/forge-std": {
+    "tag": {
+      "name": "v1.8.2",
+      "rev": "978ac6fadb62f5f0b723c996f64be52eddba6801"
+    }
+  }
+}
